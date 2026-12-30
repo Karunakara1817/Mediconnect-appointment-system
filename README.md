@@ -84,9 +84,7 @@ MediConnect aims to address these challenges by providing a centralized digital 
 | Authentication | User Access Management |
 | Vercel | Frontend Deployment |
 
-> Replace these generic entries with the exact frameworks and technologies used in your implementation.
 
----
 
 ## 🏗️ System Architecture
 
