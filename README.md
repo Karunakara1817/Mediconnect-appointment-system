@@ -120,7 +120,6 @@ flowchart TD
     O --> P[Database]
 ```
 
-*This is a conceptual architecture. Update it to represent your actual application.*
 
 ---
 
